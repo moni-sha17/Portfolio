@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+</head>
+
+<body
+    background="https://static.vecteezy.com/system/resources/previews/006/849/504/original/abstract-background-with-soft-gradient-color-and-dynamic-shadow-on-background-background-for-wallpaper-eps-10-free-vector.jpg">
+    <header>
+        <h1>
+            <center>Welcome to my Portfolio</center>
+        </h1>
+        <p>
+            <center>Hello! I'm Monisha, a web developer Student learning HTML, CSS, JAVASCRIPT, REACT-JS</center>
+        </p>
+    </header>
+    <hr>
+
+    <main>
+        <secction>
+            <h2>About Me:</h2>
+            <p>I am a passionate web development student who loves creating simple, clean, and user-friendly web pages.
+                I enjoy learning new technologies and improving my skills every day. Right now, I’m focusing on
+                mastering HTML, CSS, JavaScript, and React so I can build beautiful, responsive websites.</p>
+        </secction>
+        <hr>
+
+        <section>
+            <h2>Skills:</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JAVASCRIPT</li>
+                <li>REACT-JS</li>
+            </ul>
+        </section>
+        <hr>
+
+        <section>
+            <h2>Projects:</h2>
+            <h3>Shopop Website</h3>
+            <p>Shopop is a basic e-commerce website.</p>
+            <h3>TO-DO List</h3>
+            <p>A simple and interactive To-Do List web application designed to help users organize and manage daily
+                tasks efficiently. </p>
+        </section>
+        <hr>
+
+
+        <section>
+            <h2>Contact Me:</h2>
+            <form>
+
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" placeholder="Name"><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" placeholder="Email"><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" rows="5"></textarea><br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+        <hr>
+    </main>
+
+    <footer>
+        <p>
+            <center>© 2025. All rights reserved.</center>
+        </p>
+    </footer>
+</body>
+
+</html>
